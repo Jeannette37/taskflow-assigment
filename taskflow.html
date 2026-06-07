@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <nav class="navbar">
+    <div>TaskFlow</div>
+    <button id="themeToggle">Toggle Theme</button>
+    <button id="btnNewTask">New Task</button>
+    <input type="text" id="searchInput" placeholder="Search tasks...">
+   </nav> 
+   <main class="board-wrapper" id="boardWrapper">
+    <div class="column" data-col="todo">
+        <h2>To Do</h2>
+    <div class="task-list" id="list-todo">
+    </div>
+    </div>
+
+    <div class="column" data-col="prog">
+    <h2>In Progress</h2>
+    <div class="task-list" id="list-prog">
+
+    </div>
+  </div>
+
+   <div class="column" data-col="done">
+    <h2>Done</h2>
+    <div class="task-list" id="list-done">
+    </div>
+  </div>
+
+   </main>
+   <div id="modalOverlay" class="modal-overlay">
+    <div class="modal">
+        <h2>New Task</h2>
+    
+            <input type="text" id="taskTitle" placeholder="Task Title">
+            <button id="btnSubmit">Add Task</button>
+            <button id="btnCancel">Cancel</button>
+        
+    </div>
+   </div>
+   <script src="app.js"></script>
+
+</body>
+</html>
