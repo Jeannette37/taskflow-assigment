@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 [data-theme="dark"]{
     --bg: #0b0c0f;
     --surface: #13151a;
@@ -74,7 +74,7 @@ display: flex;
 }
 .hidden {
     display: none;
-=======
+}
 * {
   box-sizing: border-box;
   margin: 0;
